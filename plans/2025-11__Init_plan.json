@@ -1,0 +1,46 @@
+{
+  "year": 2025,
+  "month": 11,
+  "settings": {
+    "shift_codes": [
+      "F",
+      "S",
+      "N",
+      "C"
+    ],
+    "legend_labels": {
+      "F": "Fr\u00fchdienst",
+      "S": "Sp\u00e4tdienst",
+      "N": "Nachtdienst",
+      "C": "Team/Coaching"
+    },
+    "shift_colors": {
+      "F": "#a5d6a7",
+      "S": "#90caf9",
+      "N": "#ce93d8",
+      "C": "#ffcc80"
+    },
+    "employees": [
+      {
+        "name": "Hausotter, Petra",
+        "role": "Erzieherin",
+        "fk": "FK-20"
+      },
+      {
+        "name": "Betz, Florian",
+        "role": "Heilerziehungspfleger/in",
+        "fk": "FK-25"
+      },
+      {
+        "name": "Lubrich, Patrick",
+        "role": "",
+        "fk": "FK-0"
+      },
+      {
+        "name": "Scholz, Benjamin",
+        "role": "Heilerziehungspfleger/in",
+        "fk": "FK-27"
+      }
+    ]
+  }
+}
